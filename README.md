@@ -17,6 +17,5 @@ What I learned the hard way:
 Limits: it is trained on lab datasets, so it is a learning project, not a production security tool.
 
 Stack: Python, scikit-learn, FastAPI, HTML/CSS/JavaScript.
-Code: [GitHub link]
 
 #MachineLearning #Cybersecurity #FastAPI #scikitlearn #DataScience
